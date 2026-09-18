@@ -60,17 +60,17 @@ export default function Carousels() {
             >
                 <CarouselContent className="">
                     {reviews.map((review, index) => (
-                        <CarouselItem key={index} className="pl-4 basis-full sm:basis-[400px] lg:basis-[400px]">
-                            <div className="p-1 h-full">
-                                <Card className="p-[36px_36px_96px_36px] ring-0 w-[400px] h-[310px] max-w-full rounded-[48px] bg-white border-none shadow-[12px_12px_20px_rgba(0,0,0,0.1)]">
+                        <CarouselItem key={index} className="pl-4 basis-full sm:basis-[400px] lg:basis-[400px] md:basis-[300px]">
+                            <div className="p-2 sm:p-4 lg:p-8 md:p-4 ">
+                                <Card className="p-[36px_36px_96px_36px] md:p-[36px_36px_48px_36px] ring-0 w-[400px] h-[310px] max-w-full rounded-[48px] bg-white border-none shadow-[12px_12px_20px_rgba(0,0,0,0.1)]">
                                     <CardContent className="flex flex-col justify-between h-full gap-[24px] p-0">
                                         <div>
                                             <StarRating />
-                                            <p className="text-[#02033B] text-sm leading-relaxed">
+                                            <p className="text-[#02033B] text-sm  md:text-xs lg:text-sm sm:text-xs leading-relaxed">
                                                 {review.quote}
                                             </p>
                                         </div>
-                                        <span className="font-bold text-[#02033B] text-sm">
+                                        <span className="font-bold text-[#02033B] text-sm  md:text-sm sm:text-xs">
                                             {review.author}
                                         </span>
                                     </CardContent>

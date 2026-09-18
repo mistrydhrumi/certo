@@ -42,7 +42,7 @@ export default function Hero() {
                         alt="Person using phone"
                         width={680}
                         height={680}
-                        className="object-cover border-t-[16px] lg:border-t-[26px] border-l-[16px] lg:border-l-[26px] border-[#4335DE] w-[340px] sm:w-[450px] lg:w-[680px] h-auto"
+                        className="hidden lg:block md:block md:w-fit object-cover border-t-[16px] lg:border-t-[26px] border-l-[16px] lg:border-l-[26px] border-[#4335DE] w-[340px] sm:w-[450px] lg:w-[680px] h-auto "
                         priority
                     />
                 </div>
@@ -55,7 +55,7 @@ export default function Hero() {
                         alt="Certo app interface on phone"
                         width={280}
                         height={535}
-                        className="w-[220px] lg:w-[285px] h-auto rounded-2xl"
+                        className="hidden lg:block md:block md:w-fit w-[220px] lg:w-[285px] h-auto rounded-2xl"
                     />
                 </div>
 

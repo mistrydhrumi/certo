@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import React from "react";
 
 interface FeatureItem {
@@ -47,8 +48,9 @@ const features: FeatureItem[] = [
 
 export default function Spyware() {
     return (
-        <section className="font-inter bg-gradient-to-b from-[#F3F8FF] to-[#E7EFFA] py-16 px-4 sm:px-6 lg:px-8">
-            <div className="max-w-4xl mx-auto text-center">
+        <section className="font-inter bg-gradient-to-b from-[#F3F8FF] to-[#E7EFFA] w-full py-12 md:py-[84px] px-6 sm:px-8 lg:px-[264px] bg-white">
+            {/* Synchronized container width to max-w-7xl */}
+            <div className="max-w-7xl mx-auto text-center">
                 {/* Section Heading */}
                 <h2 className="text-3xl sm:text-4xl font-extrabold text-[#111827] tracking-tight mb-12">
                     Get your freedom back, stop mobile <br className="hidden sm:block" />
@@ -56,9 +58,9 @@ export default function Spyware() {
                 </h2>
 
                 {/* Card Container */}
-                <div className="bg-white rounded-[48px] shadow-xl  p-8 sm:p-12">
+                <div className="bg-white rounded-[48px] shadow-xl  sm:p-12">
                     {/* Features Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-[48px] pt-[72px] px-[48px] mb-12 ">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-12 pt-8 px-2 sm:px-8 mb-12">
                         {features.map((feature, index) => (
                             <div key={index} className="flex flex-col items-center text-center">
                                 <div className="w-14 h-14 mb-4 flex items-center justify-center">
@@ -79,27 +81,15 @@ export default function Spyware() {
                     </div>
 
                     {/* Call to Action Buttons */}
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 border-t border-gray-100">
+                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8 ">
                         {/* Primary Button */}
-                        <button className="w-full sm:w-auto inline-flex items-center justify-center bg-[#fbbf24] hover:bg-[#f59e0b] text-[#111827] font-bold px-8 py-3.5 rounded-full shadow-md transition-all duration-200 group">
+                        <button className="w-full sm:w-auto inline-flex items-center justify-center bg-[#fbbf24] hover:bg-[#f59e0b] text-[#111827] font-extrabold px-8 py-3.5 rounded-full shadow-md transition-all duration-200 group">
                             Get Certo for iPhone
-                            <svg
-                                className="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform"
-                                fill="none"
-                                stroke="currentColor"
-                                strokeWidth="2.5"
-                                viewBox="0 0 24 24"
-                            >
-                                <path
-                                    strokeLinecap="round"
-                                    strokeLinejoin="round"
-                                    d="M9 5l7 7-7 7"
-                                />
-                            </svg>
+                            <ArrowRight className="w-4 h-4  transition-transform group-hover:translate-x-0.5" />
                         </button>
 
                         {/* Secondary Button */}
-                        <button className="w-full sm:w-auto inline-flex items-center justify-center bg-white hover:bg-gray-50 text-[#111827] font-bold px-8 py-3.5 rounded-full border-2 border-[#111827] transition-all duration-200">
+                        <button className="w-full sm:w-auto inline-flex items-center justify-center bg-white hover:bg-gray-50 text-[#111827] font-extrabold px-8 py-3.5 rounded-full border-2 border-[#111827] transition-all duration-200">
                             Get Certo for Android
                         </button>
                     </div>
